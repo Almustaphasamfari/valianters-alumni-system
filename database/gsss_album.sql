@@ -1,0 +1,21 @@
+CREATE DATABASE gsss_album;
+
+USE gsss_album;
+
+CREATE TABLE students (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  fullname VARCHAR(100) NOT NULL,
+  nickname VARCHAR(50),
+  phone VARCHAR(20) NOT NULL,
+  photo VARCHAR(255) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE admins (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  username VARCHAR(50) UNIQUE NOT NULL,
+  password VARCHAR(255) NOT NULL
+);
+
+ALTER TABLE admins
+ADD role ENUM('super','admin') DEFAULT 'admin';

@@ -1,0 +1,214 @@
+@media (max-width: 600px) {
+  .admin-nav {
+    flex-wrap: wrap;
+  }
+
+  .admin-nav a {
+    flex: 1 1 48%;
+    text-align: center;
+  }
+
+  .admin-nav .logout {
+    flex: 1 1 100%;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.gen-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.admin-container {
+  background: #1e293b;
+  padding: 30px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.admin-container h1 {
+  margin-bottom: 5px;
+}
+
+.admin-container p {
+  font-size: 0.9rem;
+  color: #cbd5f5;
+  margin-bottom: 20px;
+}
+
+label {
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #22c55e;
+  border: none;
+  border-radius: 10px;
+  color: #022c22;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #16a34a;
+}
+
+.note {
+  margin-top: 15px;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  text-align: center;
+}
+
+/* ADMIN HEADER */
+.admin-header {
+  background: #0f172a;
+  color: #fff;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.admin-info {
+  font-size: 0.9rem;
+}
+
+.admin-name {
+  font-weight: 600;
+}
+
+.admin-role {
+  color: #94a3b8;
+  margin-left: 5px;
+}
+
+/* NAVBAR */
+.admin-nav {
+  background: #1e293b;
+  display: flex;
+  gap: 10px;
+  padding: 10px 15px;
+}
+
+.admin-nav a {
+  text-decoration: none;
+  color: #e5e7eb;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.admin-nav a:hover {
+  background: #334155;
+}
+
+.admin-nav .logout {
+  margin-left: auto;
+  background: #dc2626;
+  color: #fff;
+}
+
+.admin-nav .logout:hover {
+  background: #b91c1c;
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.students-table th {
+  background: #0d6efd;
+  color: #fff;
+  text-align: left;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.students-table td {
+  padding: 12px;
+  color: #0f172a;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.students-table tr:hover {
+  background: #f9f9f9;
+}
+
+.student-photo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* Action buttons */
+.actions {
+  white-space: nowrap;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  margin-right: 5px;
+}
+
+.btn.edit {
+  background: #198754;
+  color: #fff;
+}
+
+.btn.delete {
+  background: #dc3545;
+  color: #fff;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+
+  .students-table th:nth-child(3),
+  .students-table td:nth-child(3) {
+    display: none;
+    /* hide phone on small screens */
+  }
+}
