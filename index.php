@@ -31,7 +31,7 @@
 
   <div class="cards-container" id="cards-container">
     <?php
-    $result = $conn->query("SELECT * FROM students");
+    $result = $conn->query("SELECT * FROM students ORDER BY fullname");
 
     while ($s = $result->fetch_assoc()):
       $fullname = htmlspecialchars($s['fullname']);
@@ -44,7 +44,7 @@
         data-nick="<?= strtolower($nickname); ?>">
 
         <div class="img-holder">
-          <img src="./assets/images/students/<?= $photo; ?>" alt="<?= $fullname; ?>">
+          <img src="./assets/images/students/<?= $photo; ?>" alt="<?= $fullname; ?>" class="student-img" onclick="openPreview(this.src)">
         </div>
 
         <h2 class="fullname"><?= $fullname; ?></h2>
@@ -59,7 +59,25 @@
       </div>
     <?php endwhile; ?>
   </div>
+
+  <div id="imagePreview" class="image-preview">
+    <span class="close-btn" onclick="closePreview()">&times;</span>
+    <img id="previewing">
+  </div>
   <script src="./assets/js/script.js"></script>
+  <script>
+    function openPreview(src) {
+      const preview = document.getElementById('imagePreview');
+      const img = document.getElementById('previewing');
+
+      img.src = src;
+      preview.style.display = 'flex';
+    }
+
+    function closePreview() {
+      document.getElementById('imagePreview').style.display = 'none';
+    }
+  </script>
 
   <footer>
     <div class="footer-container">
